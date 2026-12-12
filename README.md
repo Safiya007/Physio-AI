@@ -1,6 +1,7 @@
 # 🧠 Physio AI
 
 An AI-powered physiotherapy assistant that helps users track posture, get exercise recommendations, and improve recovery using smart insights.
+LIVE LINK:https://physio-ai-bice.vercel.app/
 
 ## 🚀 Features
 
